@@ -26,7 +26,7 @@ Response (stdout, JSON):
   or on failure: {"ok": false, "error": "..."}
 
 Usage:
-  echo '{"prompt": "...", "cwd": "/mnt/c/.../applogger"}' | python3 claudex.py
+  echo '{"prompt": "...", "cwd": "/abs/path/to/workdir"}' | python3 claudex.py
   echo '{"prompt": "...", "resume": "my-session-name"}' | python3 claudex.py
 
 Session registry:
